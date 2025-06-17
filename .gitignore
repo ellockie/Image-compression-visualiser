@@ -1,5 +1,8 @@
 # Folders
 
 .idea/
+image_analysis_output/
 
 # Files
+
+launch.sh
