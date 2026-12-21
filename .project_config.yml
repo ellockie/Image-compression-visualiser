@@ -1,4 +1,5 @@
 project:
   name: "img-compr-visual"
   python_version: "3.12.6"
-  main_filename: "launch.sh"
+  entrypoint: "image_compression_visualiser.py"
+  project_version: "0.1.1"
