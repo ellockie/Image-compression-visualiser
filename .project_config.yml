@@ -1,5 +1,8 @@
 project:
-  name: "img-compr-visual"
+  project_name: "img-compr-visual"
+  vename: "img-compr-visual"
+  config_version: 4
+  env_manager: "venv"
   python_version: "3.12.6"
-  entrypoint: "image_compression_visualiser.py"
+  run_command: "python image_compression_visualiser.py"
   project_version: "0.1.1"
