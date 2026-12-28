@@ -6,6 +6,7 @@ This project follows [Semantic Versioning](https://semver.org).
 ## [Unreleased]
 
 ### Changed
+- The project is now shown as "Img Compr Visual" in the launcher.
 - `.project_config.yml` follows config standard v4 (`run_command` says what runs).
 
 ## [0.1.1] - 2026-12-21

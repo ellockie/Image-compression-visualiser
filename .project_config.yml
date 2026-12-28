@@ -1,5 +1,5 @@
 project:
-  project_name: "img-compr-visual"
+  project_name: "Img Compr Visual"
   vename: "img-compr-visual"
   config_version: 4
   env_manager: "venv"
